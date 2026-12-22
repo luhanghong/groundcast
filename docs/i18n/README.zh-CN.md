@@ -9,14 +9,14 @@
 <p><b>把你自己的学习资料变成播客式音频，每一句陈述都有资料依据。</b></p>
 
 <p>
-  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/rohanhong/groundcast"></a>
-  <a href="https://github.com/rohanhong/groundcast/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rohanhong/groundcast"></a>
+  <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/github/license/luhanghong/groundcast"></a>
+  <a href="https://github.com/luhanghong/groundcast/releases"><img alt="Release" src="https://img.shields.io/github/v/release/luhanghong/groundcast"></a>
   <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://github.com/rohanhong/groundcast/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/rohanhong/groundcast"></a>
-  <a href="https://github.com/rohanhong/groundcast/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/rohanhong/groundcast?style=flat"></a>
+  <a href="https://github.com/luhanghong/groundcast/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/luhanghong/groundcast"></a>
+  <a href="https://github.com/luhanghong/groundcast/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/luhanghong/groundcast?style=flat"></a>
   <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
   <!-- Reserved badges: uncomment when the service exists.
-  <a href="https://github.com/rohanhong/groundcast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rohanhong/groundcast/ci.yml?branch=main"></a>
+  <a href="https://github.com/luhanghong/groundcast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/luhanghong/groundcast/ci.yml?branch=main"></a>
   -->
 </p>
 
@@ -54,7 +54,7 @@ Groundcast 是一个个人使用的本地 Web 应用，把你手头已有的学�
 
 1. 克隆仓库：
    ```bash
-   git clone https://github.com/rohanhong/groundcast.git
+   git clone https://github.com/luhanghong/groundcast.git
    cd groundcast
    ```
 2. 运行安装程序。它会创建 conda 环境（Python 3.12、ffmpeg、poppler、用于扫描件的 Tesseract，并以可编辑模式安装 Groundcast 本身），然后询问要添加哪些部分：语音合成所用的 PyTorch 版本（它读取 `nvidia-smi`，推荐你的显卡和驱动能运行的最新版本，没有可用显卡时推荐 CPU 版）、视频和音频的语音识别、Piper 备用语音，以及 API 后端。按回车即采用推荐项；最后它会检查安装结果，在桌面和开始菜单（Linux 上是应用程序菜单，macOS 上是 `~/Applications`）创建 Groundcast 快捷方式，并询问是否立即启动 Groundcast。
@@ -164,10 +164,10 @@ MIT 只覆盖本仓库的代码。下列各模型与程序保留各自的许可�
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/#rohanhong/groundcast&Date">
+<a href="https://www.star-history.com/#luhanghong/groundcast&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date" width="600">
   </picture>
 </a>

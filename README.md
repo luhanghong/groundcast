@@ -9,14 +9,14 @@
 <p><b>Turn your own study materials into podcast-style audio sessions, with every statement grounded in those materials.</b></p>
 
 <p>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/rohanhong/groundcast"></a>
-  <a href="https://github.com/rohanhong/groundcast/releases"><img alt="Release" src="https://img.shields.io/github/v/release/rohanhong/groundcast"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/luhanghong/groundcast"></a>
+  <a href="https://github.com/luhanghong/groundcast/releases"><img alt="Release" src="https://img.shields.io/github/v/release/luhanghong/groundcast"></a>
   <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://github.com/rohanhong/groundcast/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/rohanhong/groundcast"></a>
-  <a href="https://github.com/rohanhong/groundcast/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/rohanhong/groundcast?style=flat"></a>
+  <a href="https://github.com/luhanghong/groundcast/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/luhanghong/groundcast"></a>
+  <a href="https://github.com/luhanghong/groundcast/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/luhanghong/groundcast?style=flat"></a>
   <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
   <!-- Reserved badges: uncomment when the service exists.
-  <a href="https://github.com/rohanhong/groundcast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/rohanhong/groundcast/ci.yml?branch=main"></a>
+  <a href="https://github.com/luhanghong/groundcast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/luhanghong/groundcast/ci.yml?branch=main"></a>
   -->
 </p>
 
@@ -84,7 +84,7 @@ result as an MP3 you can play in any phone player.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/rohanhong/groundcast.git
+   git clone https://github.com/luhanghong/groundcast.git
    cd groundcast
    ```
 2. Run the installer. It creates the conda environment (Python 3.12, ffmpeg,
@@ -250,10 +250,10 @@ first.
 
 ## ⭐ Star History
 
-<a href="https://www.star-history.com/#rohanhong/groundcast&Date">
+<a href="https://www.star-history.com/#luhanghong/groundcast&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rohanhong/groundcast&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=luhanghong/groundcast&type=Date" width="600">
   </picture>
 </a>
