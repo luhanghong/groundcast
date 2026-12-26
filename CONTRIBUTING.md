@@ -41,13 +41,13 @@ never in a public issue.
 ## Workflow
 
 1. Fork the repository and clone your fork.
-2. Wire up the commit template: `git config commit.template .gitmessage`.
-3. Create a short-lived branch off `main`, named
-   `<type>/<scope>/<short-desc>` per the Branch Naming section of
-   `.gitmessage` (for example `feature/tts/kokoro-render`).
-4. Commit in the `.gitmessage` format, `<type>(<scope>): <subject>`, one
-   logical change per commit.
-5. Push to your fork and open a pull request against `main`. Describe what
+2. Create a short-lived branch off `main`, named per
+   [Conventional Branch](https://conventionalbranch.org/), for example
+   `feature/tts-kokoro-render`.
+3. Commit one logical change at a time, in the
+   [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+   format, `<type>(<scope>): <subject>`.
+4. Push to your fork and open a pull request against `main`. Describe what
    changed and why, and link the issue it resolves.
 
 ## Change Rules
@@ -76,7 +76,7 @@ never in a public issue.
       `LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'`
       prints nothing.
 - [ ] README and CONTRIBUTING files agree with their translations.
-- [ ] Commit messages follow `.gitmessage`.
+- [ ] Commit messages follow Conventional Commits.
 
 ## License
 

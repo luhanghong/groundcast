@@ -27,10 +27,9 @@
 ## 工作流程
 
 1. Fork 本仓库并克隆你的 fork。
-2. 配置提交模板：`git config commit.template .gitmessage`。
-3. 从 `main` 创建短期分支，按 `.gitmessage` 的 Branch Naming 一节命名为 `<type>/<scope>/<short-desc>`（例如 `feature/tts/kokoro-render`）。
-4. 按 `.gitmessage` 的格式 `<type>(<scope>): <subject>` 提交，每个提交只做一件事。
-5. 推送到你的 fork，向 `main` 发起拉取请求。说明改了什么、为什么改，并关联对应的 issue。
+2. 从 `main` 创建短期分支，按 [Conventional Branch](https://conventionalbranch.org/) 命名，例如 `feature/tts-kokoro-render`。
+3. 按 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>` 提交，每个提交只做一件事。
+4. 推送到你的 fork，向 `main` 发起拉取请求。说明改了什么、为什么改，并关联对应的 issue。
 
 ## 改动规则
 
@@ -47,7 +46,7 @@
 - [ ] 改动中没有用户数据、模型权重或密钥。
 - [ ] README 与 CONTRIBUTING 文件之外没有非 ASCII 文本：`LC_ALL=C git grep -nI --untracked '[^[:print:][:space:]]' -- . ':!README.md' ':!CONTRIBUTING.md' ':!docs/i18n'` 没有输出。
 - [ ] README、CONTRIBUTING 与各自译文内容一致。
-- [ ] 提交信息符合 `.gitmessage`。
+- [ ] 提交信息符合 Conventional Commits。
 
 ## 许可证
 

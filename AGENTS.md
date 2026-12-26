@@ -112,9 +112,11 @@ which every statement is grounded in those materials.
 - The product name is Groundcast (capital G) in prose, the UI, window
   titles, and shortcuts; `groundcast` stays for the command, the Python
   package, file and folder names, and identifiers such as the data directory.
-- Commits and branching follow `.gitmessage` (see its `Workflow:` and
-  `Adopted:` lines). `.gitmessage` is normative for the repository's
-  commit and merge messages and wins over any tool's reading of it.
+- Trunk-based: commit directly to `main`; short-lived branches are optional.
+  Never force-push or rewrite `main`.
+- Commit messages follow
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
+  branch names follow [Conventional Branch](https://conventionalbranch.org/).
 - `README.md` and `CONTRIBUTING.md` are canonical English; each
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
   set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,

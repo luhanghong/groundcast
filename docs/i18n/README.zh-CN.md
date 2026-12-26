@@ -134,7 +134,7 @@ MIT 只覆盖本仓库的代码。下列各模型与程序保留各自的许可�
 | 主题 | 位置 |
 |---|---|
 | 智能体指令、命令、目录布局 | [`AGENTS.md`](../../AGENTS.md) |
-| 提交格式、工作流、分支命名 | [`.gitmessage`](../../.gitmessage) |
+| 分支与提交 | [`CONTRIBUTING.zh-CN.md`](CONTRIBUTING.zh-CN.md) |
 | 环境定义 | [`environment.yml`](../../environment.yml)、[`pyproject.toml`](../../pyproject.toml) |
 | 配置项参考 | [`config/groundcast.example.toml`](../../config/groundcast.example.toml) |
 | Verifier 评估集（`groundcast eval`） | [`evals/seeded/`](../../evals/seeded/) |
