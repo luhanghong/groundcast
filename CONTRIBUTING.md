@@ -53,8 +53,9 @@ never in a public issue.
    changed and why, and link the issue it resolves.
 
 Every change to `main`, the maintainer's included, goes through a pull
-request. The maintainer merges it with a merge commit, so your commits stay in
-the history as you wrote them.
+request. It can be merged once the CI tests pass on Ubuntu and Windows and the
+branch is up to date with `main`. The maintainer merges it with a merge commit,
+so your commits stay in the history as you wrote them.
 
 ## Change Rules
 
