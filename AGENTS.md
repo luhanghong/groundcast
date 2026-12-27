@@ -39,6 +39,8 @@ which every statement is grounded in those materials.
   (pick the build the driver supports). Re-run it after anything that
   reinstalls torch from PyPI, which brings back the CPU build.
 - Test: `python -m pytest` (fake LLM backend, silent TTS; no network).
+  `.github/workflows/ci.yml` runs it on Ubuntu and Windows for every pull
+  request and every push to `main`.
 - Rebuild the brand kit from its tokens and config: `python -m
   groundcast.icon` (checks the kit, then rewrites `assets/brand/` and its
   copies; see `assets/brand/README.md`).

@@ -15,9 +15,7 @@
   <a href="https://github.com/luhanghong/groundcast/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/luhanghong/groundcast"></a>
   <a href="https://github.com/luhanghong/groundcast/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/luhanghong/groundcast?style=flat"></a>
   <a href="https://agents.md"><img alt="AGENTS.md" src="https://img.shields.io/badge/AGENTS.md-ready-24292f"></a>
-  <!-- Reserved badges: uncomment when the service exists.
   <a href="https://github.com/luhanghong/groundcast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/luhanghong/groundcast/ci.yml?branch=main"></a>
-  -->
 </p>
 
 <p>🌐 <a href="../../README.md">English</a> | <b>简体中文</b></p>
