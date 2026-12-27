@@ -42,13 +42,19 @@ never in a public issue.
 
 1. Fork the repository and clone your fork.
 2. Create a short-lived branch off `main`, named per
-   [Conventional Branch](https://conventionalbranch.org/), for example
-   `feature/tts-kokoro-render`.
+   [Conventional Branch](https://conventionalbranch.org/):
+   `feature/`, `bugfix/`, or `chore/` and a short description, for example
+   `feature/tts-kokoro-render`. The maintainer also uses `hotfix/` and
+   `release/`.
 3. Commit one logical change at a time, in the
    [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
    format, `<type>(<scope>): <subject>`.
 4. Push to your fork and open a pull request against `main`. Describe what
    changed and why, and link the issue it resolves.
+
+Every change to `main`, the maintainer's included, goes through a pull
+request. The maintainer merges it with a merge commit, so your commits stay in
+the history as you wrote them.
 
 ## Change Rules
 

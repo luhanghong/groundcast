@@ -27,9 +27,11 @@
 ## 工作流程
 
 1. Fork 本仓库并克隆你的 fork。
-2. 从 `main` 创建短期分支，按 [Conventional Branch](https://conventionalbranch.org/) 命名，例如 `feature/tts-kokoro-render`。
+2. 从 `main` 创建短期分支，按 [Conventional Branch](https://conventionalbranch.org/) 命名：以 `feature/`、`bugfix/` 或 `chore/` 开头，后接简短描述，例如 `feature/tts-kokoro-render`。维护者还会使用 `hotfix/` 和 `release/`。
 3. 按 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>` 提交，每个提交只做一件事。
 4. 推送到你的 fork，向 `main` 发起拉取请求。说明改了什么、为什么改，并关联对应的 issue。
+
+对 `main` 的每项改动（包括维护者自己的）都通过拉取请求进行。维护者用合并提交（merge commit）合并，因此你的提交会原样保留在历史中。
 
 ## 改动规则
 
