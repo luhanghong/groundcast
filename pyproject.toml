@@ -33,7 +33,9 @@ tts = [
 # Speech recognition for video and audio materials.
 asr = ["faster-whisper>=1.2"]
 # resvg-py renders the committed PNG files in `python -m groundcast.icon`.
-dev = ["pytest>=8.0", "httpx>=0.27", "resvg-py>=0.5"]
+# misaki without extras (no PyTorch, no GPL packages) lets the test that keeps
+# espeak-ng out of the process run without the tts extra.
+dev = ["pytest>=8.0", "httpx>=0.27", "resvg-py>=0.5", "misaki>=0.9.4"]
 
 [project.scripts]
 groundcast = "groundcast.cli:main"
