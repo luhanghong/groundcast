@@ -31,7 +31,7 @@
 3. 按 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) 格式 `<type>(<scope>): <subject>` 提交，每个提交只做一件事。
 4. 推送到你的 fork，向 `main` 发起拉取请求。说明改了什么、为什么改，并关联对应的 issue。
 
-对 `main` 的每项改动（包括维护者自己的）都通过拉取请求进行。维护者用合并提交（merge commit）合并，因此你的提交会原样保留在历史中。
+对 `main` 的每项改动（包括维护者自己的）都通过拉取请求进行。CI 测试在 Ubuntu 和 Windows 上都通过，且分支已同步 `main` 的最新提交后，才能合并。维护者用合并提交（merge commit）合并，因此你的提交会原样保留在历史中。
 
 ## 改动规则
 

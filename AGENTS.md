@@ -137,7 +137,9 @@ which every statement is grounded in those materials.
   is copied back into the file.
 - `.github/rulesets/` records the GitHub rulesets, one file each, named after
   the ruleset. `main.json` blocks deleting and force-pushing the default
-  branch and requires a pull request merged with a merge commit;
+  branch and requires a pull request merged with a merge commit, up to date
+  with the branch and with both CI checks passed (it names the checks, so
+  renaming the job or an OS in `ci.yml` means changing it too);
   `release-tags.json` blocks moving and deleting `v*.*.*` tags, so a wrong
   release is followed by a new version. Nobody can bypass them. GitHub does
   not read the files either: a change goes to both the file and GitHub, and
