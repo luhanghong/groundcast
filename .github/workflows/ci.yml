@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # .github/rulesets/main.json requires these checks by name, so they must
+  # The ruleset main on GitHub requires these checks by name, so they must
   # report on every pull request: no path filter, and no rename here alone.
   test:
     name: test (${{ matrix.os }})
