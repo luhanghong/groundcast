@@ -127,23 +127,17 @@ which every statement is grounded in those materials.
   translation (`docs/i18n/<NAME>.<locale>.md`) changes in the same change
   set. The front-page documents (README, CONTRIBUTING, CODE_OF_CONDUCT,
   SECURITY, LICENSE, and when needed TERMS, NOTICE, and COPYING), their
-  translations, the header images in `.github/assets/`, and the settings
-  record `.github/settings.yml` form one set and change together.
+  translations, and the header images in `.github/assets/` form one
+  set and change together.
   README files may use emoji; README and CONTRIBUTING files and their
   translations may use non-English text.
-- `.github/settings.yml` records the GitHub "About" panel (description,
-  website, topics) and the template flag. GitHub does not read it: change
-  the file first, then apply it on GitHub by hand; a change made on GitHub
-  is copied back into the file.
-- `.github/rulesets/` records the GitHub rulesets, one file each, named after
-  the ruleset. `main.json` blocks deleting and force-pushing the default
-  branch and requires a pull request merged with a merge commit, up to date
-  with the branch and with both CI checks passed (it names the checks, so
-  renaming the job or an OS in `ci.yml` means changing it too);
-  `release-tags.json` blocks moving and deleting `v*.*.*` tags, so a wrong
-  release is followed by a new version. Nobody can bypass them. GitHub does
-  not read the files either: a change goes to both the file and GitHub, and
-  to GitHub only when the user asks for it.
+- Two rulesets on GitHub enforce the flow, with no bypass for anyone. `main`
+  blocks deleting and force-pushing the default branch and requires a pull
+  request merged with a merge commit, up to date with the branch and with
+  both CI checks passed (it names the checks, so renaming the job or an OS in
+  `ci.yml` means changing the ruleset too). `release-tags` blocks moving and
+  deleting `v*.*.*` tags, so a wrong release is followed by a new version.
+  Change a ruleset only when the user asks for it.
 
 ## Layout
 
